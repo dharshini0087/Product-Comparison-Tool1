@@ -1,0 +1,57 @@
+.comparison-visual-container {
+  padding: 20px;
+  margin: 0 auto;
+  max-width: 1200px;
+  font-family: 'Poppins', Arial, sans-serif;
+  background: url('https://static.vecteezy.com/system/resources/previews/021/565/033/original/minimalist-abstract-background-design-smooth-and-clean-subtle-background-vector.jpg') center/cover no-repeat;
+  background: linear-gradient(135deg, #e0f7ff, #f9f9f9);
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.comparison-charts {
+  margin: 20px auto;
+  max-width: 800px;
+  padding: 20px;
+  border: 2px solid #4a90e2;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #fef9e7, #fdf2e9);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.comparison-charts:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+.features-comparison, .security-comparison, .performance-comparison, .durability-comparison {
+  margin-top: 30px;
+  background: linear-gradient(135deg, #e8fce8, #e6f7ff);
+  padding: 20px;
+  border: 1px solid #4a90e2;
+  border-radius: 10px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  background-color: #fff;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+  overflow: hidden;
+  margin: 20px 0;
+}
+
+table thead {
+  background-color: #007bff;
+  color: white;
+}
+
+th, td {
+  padding: 12px;
+  text-align: center;
+  border: 1px solid #ddd;
+  font-size: 1rem;
+}

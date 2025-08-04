@@ -1,0 +1,24 @@
+.navbar {
+  display: flex;
+  justify-content: space-around; /* ✅ Distributes items evenly */
+  align-items: center; /* ✅ Centers items */
+  background-color: #34151d; /* ✅ Set navbar color */
+  padding: 15px; /* ✅ Adds space */
+  position: sticky; /* ✅ Keeps navbar visible when scrolling */
+  top: 0; /* ✅ Ensures it sticks at the top */
+  width: 100%; /* ✅ Full-width navbar */
+  z-index: 1000; /* ✅ Prevents overlapping issues */
+}
+
+.navbar a {
+  color: white; /* ✅ Set text color */
+  text-decoration: none; /* ✅ Remove underlines */
+  font-size: 18px; /* ✅ Adjust font size */
+  padding: 10px 15px; /* ✅ Improve clickable area */
+  transition: all 0.3s ease-in-out; /* ✅ Smooth effect */
+}
+
+.navbar a:hover {
+  background-color: rgba(255, 255, 255, 0.2); /* ✅ Add hover effect */
+  border-radius: 5px; /* ✅ Rounded effect */
+}

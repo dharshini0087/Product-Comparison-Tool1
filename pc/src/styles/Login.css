@@ -1,0 +1,89 @@
+/* ✅ Overall Form Container Styling */
+.form-container {
+    background: linear-gradient(135deg, #c67489, #c67489); /* ✅ Gradient background */
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+    padding: 40px;
+    margin: 30px auto;
+    width: 100%;
+    max-width: 420px;
+    text-align: center;
+    color: white; /* ✅ Makes text stand out */
+}
+
+/* ✅ Header Styling */
+h2 {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+/* ✅ Form Layout */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px; /* ✅ Adds spacing */
+}
+
+/* ✅ Label Styling */
+label {
+    font-weight: bold;
+    color: white; /* ✅ Keeps labels visible on gradient */
+    margin-bottom: 5px;
+}
+
+/* ✅ Input Fields Styling */
+input {
+    padding: 12px;
+    border: none; /* ✅ Removes default border */
+    border-radius: 6px;
+    font-size: 16px;
+    background:white; /* ✅ Softer input background */
+    color: #333;
+    transition: transform 0.3s ease;
+}
+
+/* ✅ Add Hover & Focus Effect */
+input:focus {
+    outline: none;
+    background: rgba(255, 255, 255, 1);
+    transform: scale(1.03); /* ✅ Slight increase in input size */
+}
+
+/* ✅ Login Button Styling */
+.login-button {
+    background-color: #34151d; /* ✅ Green for success */
+    color: white;
+    padding: 12px;
+    font-size: 18px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* ✅ Button Hover Effect */
+.login-button:hover {
+    background-color: white;
+    transform: scale(1.05);
+}
+
+/* ✅ Link to Signup */
+.switch-link {
+    margin-top: 18px;
+    font-size: 16px;
+}
+
+/* ✅ Signup Link Styling */
+.switch-link a {
+    color: #ffc107; /* ✅ A bright color to stand out */
+    font-weight: bold;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+/* ✅ Hover Effect for Signup Link */
+.switch-link a:hover {
+    color: #fd7e14; /* ✅ Makes hover noticeable */
+    text-decoration: underline;
+}
